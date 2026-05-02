@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-dark text-foreground font-sans m-0 p-0 overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-opacity-5 bg-white backdrop-blur-md border border-white border-opacity-10 shadow-lg rounded-xl;
+  }
+  
+  .glass-nav {
+    @apply bg-cyber-dark/80 backdrop-blur-md border-b border-white/5;
+  }
+  
+  .neon-text {
+    @apply text-cyber-primary text-shadow-sm shadow-cyber-primary;
+  }
+  
+  .hacker-bg {
+    background-image: 
+      radial-gradient(circle at 50% 50%, rgba(0, 255, 65, 0.05) 0%, transparent 50%),
+      linear-gradient(rgba(0, 0, 0, 0.8) 2px, transparent 2px),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.8) 2px, transparent 2px);
+    background-size: 100% 100%, 30px 30px, 30px 30px;
+  }
+
+  .matrix-bg {
+    background-color: #050914;
+    background-image: radial-gradient(circle at center, rgba(0,255,65,0.08) 0, rgba(5,9,20,1) 100%);
+  }
+}
+
+/* Base custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050914;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00FF41;
+}
